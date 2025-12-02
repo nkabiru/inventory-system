@@ -65,9 +65,9 @@ TTL:
 
 ## UI / Dashboard Design
 
-Pages and features
+### Pages and features
 
-### 1. Inventory Overview
+#### 1. Inventory Overview
 
 - total SKUs
 - total stock on hand
@@ -80,7 +80,7 @@ color coding for:
 - orange = low
 - red = critical
 
-### 2. Sales Analytics
+#### 2. Sales Analytics
 
 Charts:
 
@@ -90,7 +90,7 @@ Charts:
 - list: top-selling products
 - list: worst-selling products
 
-### 3. Product Detail Page
+#### 3. Product Detail Page
 
 For each product:
 
@@ -101,7 +101,7 @@ For each product:
 - price history
 - forecast demand over next 90 days
 
-### 4. Alerts Page
+#### 4. Alerts Page
 
 automated alerts:
 
@@ -109,13 +109,11 @@ automated alerts:
 - predicted stock-out date
 - supplier delay warnings
 
-### 5. Settings (optional)
+#### 5. Settings (optional)
 
-adjust alert thresholds
-
-#### API key settings
-
-automatic ordering toggle
+- adjust alert thresholds
+- API key settings
+- automatic ordering toggle
 
 #### UI Style
 
